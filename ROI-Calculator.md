@@ -3,11 +3,11 @@ ROI Calculator for Automation Initiatives
 ## Input Parameters
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Manual time per task (minutes) | 15 | e.g., user onboarding |
+| Manual time per task (minutes) | 15 | e.g., Health Insurance user onboarding |
 | Volume per week | 500 | |
 | Hourly wage ($) | 45 | Avg blended cost |
 | Automation dev cost ($) | 6,000 | One-time dev |
-| Platform/license cost ($/year) | 2,500 | Workato or other |
+| Platform/license cost ($/year) | 2,500 | iPAAS or other |
 
 ## Output Metrics
 - Total time saved per year = `(Task time × Volume × 52) / 60`
