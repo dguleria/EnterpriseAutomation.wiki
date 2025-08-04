@@ -1,37 +1,40 @@
-lowcode-coe-starter-kit
+# Low-Code & Process Automation Starter Kit
 
+A practical collection of templates, frameworks, and accelerators to set up and scale low-code automation, built from enterprise experience in banking, education, and digital marketplaces.
 
-├── 📁 governance/
-│   ├── governance-framework.md
-│   ├── naming-standards.md
-│   └── change-control-process.md
+> Tool-agnostic but optimized for: Workato, UiPath, OutSystems, Signavio, MuleSoft, and Power Automate.
 
-├── 📁 intake/
-│   ├── automation-intake-form.md
-│   ├── use-case-prioritization-matrix.xlsx
-│   └── process-catalog-template.md
-│
-├── 📁 templates/
-│   ├── bpmn-examples/
-│   │   ├── employee-onboarding.bpmn
-│   │   ├── content-moderation.bpmn
-│   │   └── payout-approval.bpmn
-│   ├── user-story-template.md
-│   ├── solution-design-template.md
-│   └── test-plan-template.md
-│
-├── 📁 accelerators/
-│   ├── workato-recipe-blueprints.md
-│   ├── reusable-connectors-list.md
-│   └── automation-kpis-dashboard-template.xlsx
-│
-├── 📁 roi-tools/
-│   ├── roi-calculator-template.xlsx
-│   └── automation-business-case-template.md
-│
-├── 📁 enablement/
-│   ├── citizen-dev-training-checklist.md
-│   ├── workshop-agenda-and-slides.md
-│   └── automation-quick-start-guide.md
-│
-└── README.md
+---
+
+## 📁 Folder Structure & Contents
+
+### 🔐 [Governance](./governance)
+- [Governance Framework](./governance/governance-framework.md)
+- [Naming Standards](./governance/naming-standards.md)
+- [Change Control Process](./governance/change-control-process.md)
+
+### 📝 [Intake](./intake)
+- [Automation Intake Form](./intake/automation-intake-form.md)
+- [Use Case Prioritization Matrix (Excel)](./intake/use-case-prioritization-matrix.xlsx)
+- [Process Catalog Template](./intake/process-catalog-template.md)
+
+### 🧩 [Templates](./templates)
+- [User Story Template](./templates/user-story-template.md)
+- [Solution Design Template](./templates/solution-design-template.md)
+- [Test Plan Template](./templates/test-plan-template.md)
+- [BPMN Examples](./templates/bpmn-examples)
+  - [Employee Onboarding](./templates/bpmn-examples/employee-onboarding.bpmn)
+  - [Content Moderation](./templates/bpmn-examples/content-moderation.bpmn)
+  - [Payout Approval](./templates/bpmn-examples/payout-approval.bpmn)
+
+### ⚡ [Accelerators](./accelerators)
+- [Workato Recipe Blueprints](./accelerators/workato-recipe-blueprints.md)
+- [Reusable Connectors List](./accelerators/reusable-connectors-list.md)
+- [Automation KPIs Dashboard Template (Excel)](./accelerators/automation-kpis-dashboard-template.xlsx)
+
+### 📈 [ROI Tools](./roi-tools)
+- [ROI Calculator Template (Excel)](./roi-tools/roi-calculator-template.xlsx)
+- [Business Case Template](./roi-tools/automation-business-case-template.md)
+
+### 🎓 [Enablement](./enablement)
+- [Citizen Developer]()
