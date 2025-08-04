@@ -1,4 +1,4 @@
-/lowcode-coe-starter-kit/
+lowcode-coe-starter-kit
 │
 ├── 📁 governance/
 │   ├── governance-framework.md
