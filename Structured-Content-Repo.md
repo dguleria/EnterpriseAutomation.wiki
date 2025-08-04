@@ -1,10 +1,11 @@
 lowcode-coe-starter-kit
-│
+
+
 ├── 📁 governance/
 │   ├── governance-framework.md
 │   ├── naming-standards.md
 │   └── change-control-process.md
-│
+
 ├── 📁 intake/
 │   ├── automation-intake-form.md
 │   ├── use-case-prioritization-matrix.xlsx
