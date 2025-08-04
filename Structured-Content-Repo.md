@@ -1,8 +1,8 @@
-# Low-Code & Process Automation Starter Kit
+Low-Code & Process Automation Starter Kit
 
 A practical collection of templates, frameworks, and accelerators to set up and scale low-code automation, built from enterprise experience in banking, education, and digital marketplaces.
 
-> Tool-agnostic but optimized for: Workato, UiPath, OutSystems, Signavio, MuleSoft, and Power Automate.
+Tool-agnostic but optimized for: Workato, UiPath, OutSystems, Signavio, MuleSoft, and Power Automate.
 
 ---
 
@@ -32,9 +32,9 @@ A practical collection of templates, frameworks, and accelerators to set up and 
 - [Reusable Connectors List](./accelerators/reusable-connectors-list.md)
 - [Automation KPIs Dashboard Template (Excel)](./accelerators/automation-kpis-dashboard-template.xlsx)
 
-### 📈 [ROI Tools](./roi-tools)
+### [ROI Tools](./roi-tools)
 - [ROI Calculator Template (Excel)](./roi-tools/roi-calculator-template.xlsx)
 - [Business Case Template](./roi-tools/automation-business-case-template.md)
 
-### 🎓 [Enablement](./enablement)
+### [Enablement](./enablement)
 - [Citizen Developer]()
