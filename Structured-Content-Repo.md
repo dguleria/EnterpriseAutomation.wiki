@@ -6,7 +6,7 @@ Tool-agnostic but optimized for: Workato, UiPath, OutSystems, Signavio, MuleSoft
 
 ---
 
-## 📁 Folder Structure & Contents
+## Folder Structure & Contents
 
 ### [Governance](./governance)
 - [Governance Framework](./governance/governance-framework.md)
